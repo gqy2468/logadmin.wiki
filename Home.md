@@ -8,5 +8,6 @@ LogAdmin日志查看系统是由rschome.com基于c+libevent+bootstrap开发的�
 * 支持主机、目录设置可配置。
 * 支持日志目录逐级访问。
 * 支持日志内容正则查找。
+* 支持多机器日志联合查看。
 
 ![](http://static.oschina.net/uploads/space/2016/0614/162921_uX4Y_83895.png)
