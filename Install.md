@@ -14,6 +14,8 @@ yum --enablerepo=PUIAS_6_computational install git
 
 若你的yum源本身就能安装git1.8那就直接yum install git就好了
 
+当然你也可以直接下载zip代码包解压到相应目录安装
+
 **2、安装glibc（>=2.3）：**
 
 yum install glibc
