@@ -54,3 +54,13 @@ cd /usr/local/logadmin
 
 查看命令帮助：./logadmin -h
 
+**6、卸载logadmin：**
+
+cd /usr/local/logadmin
+
+make clean
+
+cd /usr/local
+
+rm logadmin/ -rf
+
