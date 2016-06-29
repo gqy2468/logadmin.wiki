@@ -2,18 +2,27 @@
 
 1、安装git（>=1.8）：
 wget -O /etc/yum.repos.d/PUIAS_6_computational.repo https://gitlab.com/gitlab-org/gitlab-recipes/raw/master/install/centos/PUIAS_6_computational.repo
+
 wget -O /etc/pki/rpm-gpg/RPM-GPG-KEY-puias http://springdale.math.ias.edu/data/puias/6/x86_64/os/RPM-GPG-KEY-puias && rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-puias
+
 rpm -qa gpg*
+
 yum repolist
+
 yum --enablerepo=PUIAS_6_computational install git
+
 若你的yum源本身就能安装git1.8那就直接yum install git就好了
 
 2、安装glibc（>=2.3）：
+
 yum install glibc
+
 rpm -qa glibc
 
 3、安装libevent（>=1.4）：
+
 yum install libevent-devel
+
 rpm -qa libevent
 
 4、安装logadmin：
