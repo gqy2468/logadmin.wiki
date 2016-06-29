@@ -42,13 +42,15 @@ make
 
 cd /usr/local/logadmin
 
-主服务启动：./logadmin -l10.9.215.120 -p8706
+主服务启动：./logadmin -l10.9.215.120 -p8706 -d
 
-从服务启动：./logadmin -l10.9.215.89 -p8706 -s
+从服务启动：./logadmin -l10.9.215.89 -p8706 -s -d
 
 访问地址：http://10.9.215.120:8706/
 
 日志目录配置：vim conf/logadmin.conf
+
+停止服务命令：pgrep logadmin | xargs kill -s 9 
 
 查看命令帮助：./logadmin -h
 
