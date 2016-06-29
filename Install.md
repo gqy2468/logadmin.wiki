@@ -50,3 +50,5 @@ cd /usr/local/logadmin
 
 日志目录配置：vim conf/logadmin.conf
 
+查看命令帮助：./logadmin -h
+
